@@ -1,6 +1,7 @@
 /*
  * Copyright (c) 2014 - 2019 Amazon.com, Inc. or its affiliates.  All rights reserved.
  *
+ * abc123/abc123.  USE IS SUBJECT TO LICENSE TERMS.
  */
 
 #include <compiler.h>
